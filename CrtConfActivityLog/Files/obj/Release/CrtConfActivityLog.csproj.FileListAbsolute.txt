@@ -1,0 +1,17 @@
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\Bin\CrtConfActivityLog.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\Bin\CrtConfActivityLog.pdb
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.csproj.AssemblyReference.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.GeneratedMSBuildEditorConfig.editorconfig
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.AssemblyInfoInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.AssemblyInfo.cs
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.csproj.CoreCompileInputs.cache
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.dll
+C:\CI\work\BuildProduct\Deploy\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.pdb
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\Bin\CrtConfActivityLog.dll
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\Bin\CrtConfActivityLog.pdb
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.csprojAssemblyReference.cache
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.AssemblyInfoInputs.cache
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.AssemblyInfo.cs
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.csproj.CoreCompileInputs.cache
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.dll
+C:\inetpub\wwwroot\creatio_cli\Terrasoft.WebApp\Terrasoft.Configuration\Pkg\CrtConfActivityLog\Files\obj\Release\CrtConfActivityLog.pdb

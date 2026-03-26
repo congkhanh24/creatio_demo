@@ -1,0 +1,71 @@
+{
+  "version": 3,
+  "targets": {
+    ".NETFramework,Version=v4.7.2": {
+      "CrtCoreBase/8.3.3.3193": {
+        "type": "project",
+        "framework": ".NETFramework,Version=v4.7.2",
+        "compile": {
+          "bin/placeholder/CrtCoreBase.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/CrtCoreBase.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CrtCoreBase/8.3.3.3193": {
+      "type": "project",
+      "path": "../../CrtCoreBase/Files/CrtCoreBase.csproj",
+      "msbuildProject": "../../CrtCoreBase/Files/CrtCoreBase.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    ".NETFramework,Version=v4.7.2": [
+      "CrtCoreBase >= 8.3.3.3193"
+    ]
+  },
+  "packageFolders": {
+    "C:\\WINDOWS\\TEMP\\1\\NT AUTHORITY_SYSTEM\\Default\\dotnet\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "8.3.3.3193",
+    "restore": {
+      "projectUniqueName": "C:\\inetpub\\wwwroot\\creatio_cli\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\CrtDataForge\\Files\\CrtDataForge.csproj",
+      "projectName": "CrtDataForge",
+      "projectPath": "C:\\inetpub\\wwwroot\\creatio_cli\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\CrtDataForge\\Files\\CrtDataForge.csproj",
+      "packagesPath": "C:\\WINDOWS\\TEMP\\1\\NT AUTHORITY_SYSTEM\\Default\\dotnet\\.nuget\\packages\\",
+      "outputPath": "C:\\inetpub\\wwwroot\\creatio_cli\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\CrtDataForge\\Files\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\WINDOWS\\TEMP\\1\\NT AUTHORITY_SYSTEM\\Default\\dotnet\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net472"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net472": {
+          "projectReferences": {
+            "C:\\inetpub\\wwwroot\\creatio_cli\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\CrtCoreBase\\Files\\CrtCoreBase.csproj": {
+              "projectPath": "C:\\inetpub\\wwwroot\\creatio_cli\\Terrasoft.WebApp\\Terrasoft.Configuration\\Pkg\\CrtCoreBase\\Files\\CrtCoreBase.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net472": {
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\3.1.426\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
