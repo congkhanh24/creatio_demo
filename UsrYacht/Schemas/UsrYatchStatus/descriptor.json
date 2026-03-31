@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b74cb6c3-dd73-4d61-a8ae-f47bcb41f0ec",
+    "Name": "UsrYatchStatus",
+    "ModifiedOnUtc": "\/Date(1774972333000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Yatch Status",
+    "DependsOn": []
+  }
+}

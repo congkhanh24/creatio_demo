@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8ea2cbd8-f44c-4c18-b69a-ecbfaba3e41c",
+    "Name": "UsrYacth_MobileListPage",
+    "ModifiedOnUtc": "\/Date(1774888033000)\/",
+    "Parent": {
+      "UId": "011e7dda-a763-4535-9b9a-e09eddd047be",
+      "Name": "BaseMobileListTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacth mobile list page",
+    "DependsOn": []
+  }
+}

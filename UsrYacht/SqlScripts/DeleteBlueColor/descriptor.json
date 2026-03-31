@@ -1,0 +1,11 @@
+﻿{
+  "SqlScript": {
+    "UId": "448ba7d4-8a98-e33f-5c00-6bcf1719bb52",
+    "Name": "DeleteBlueColor",
+    "DBEngineType": 0,
+    "InstallType": 2,
+    "ModifiedOnUtc": "\/Date(1774863767000)\/",
+    "BackwardCompatibilityConfirmed": false,
+    "DependsOn": []
+  }
+}

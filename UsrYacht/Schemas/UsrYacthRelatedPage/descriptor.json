@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "cb64406b-6d3e-4f1c-80c9-dbee0e69e702",
+    "Name": "UsrYacthRelatedPage",
+    "ModifiedOnUtc": "\/Date(1774888033000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacth (Page settings)",
+    "DependsOn": []
+  }
+}

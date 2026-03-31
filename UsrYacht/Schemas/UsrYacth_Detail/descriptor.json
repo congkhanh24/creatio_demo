@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e6f3b09c-8a0f-4e80-bcfa-b5adda23cdc1",
+    "Name": "UsrYacth_Detail",
+    "ModifiedOnUtc": "\/Date(1774888033000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacth detail",
+    "DependsOn": []
+  }
+}

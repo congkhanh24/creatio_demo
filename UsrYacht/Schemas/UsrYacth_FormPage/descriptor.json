@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "32113184-9507-4632-b561-8393146084bc",
+    "Name": "UsrYacth_FormPage",
+    "ModifiedOnUtc": "\/Date(1774970574000)\/",
+    "Parent": {
+      "UId": "3b2e117f-8c6b-4ca5-80a2-7ebb497cddf9",
+      "Name": "PageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacth form page"
+  }
+}

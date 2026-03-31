@@ -1,0 +1,28 @@
+{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "ab256375-af1b-466d-983b-41429199d11d",
+      "A2": "UsrYacthMobileRelatedPage",
+      "A5": "6f71e54c-1960-40c9-94f6-073fd67699ab",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "5530927f-22ea-e7c9-4ccf-506d3a6c2ed2",
+      "B8": "0.0.0.0",
+      "AD1": "71ae1c7f-85de-451b-988a-a463deb2551a",
+      "AD2": "EntitySchemaManager",
+      "AD3": "MobileRelatedPage",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "Pages": [
+          {
+            "UId": "69196c6e-7c32-4600-aae6-a2735df2fc82",
+            "PageSchemaUId": "e7087761-7c85-4120-a8b9-2cb573e26166",
+            "IsDefault": true
+          }
+        ]
+      }
+    }
+  }
+}

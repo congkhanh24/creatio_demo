@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e7087761-7c85-4120-a8b9-2cb573e26166",
+    "Name": "UsrYacth_MobileFormPage",
+    "ModifiedOnUtc": "\/Date(1774888033000)\/",
+    "Parent": {
+      "UId": "019c694a-1a3b-4812-b2e5-219b326061ae",
+      "Name": "MobilePageWithTabsFreedomTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacth mobile form page",
+    "DependsOn": []
+  }
+}

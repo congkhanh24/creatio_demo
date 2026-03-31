@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "6a9bcc5b-ce08-4e5a-bfcc-6e1c69c6ad27",
+    "Name": "UsrYacth_ListPage",
+    "ModifiedOnUtc": "\/Date(1774969317000)\/",
+    "Parent": {
+      "UId": "b7b898d0-8c77-4953-c097-23fa6800da02",
+      "Name": "ListPageV3Template"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacth list page"
+  }
+}

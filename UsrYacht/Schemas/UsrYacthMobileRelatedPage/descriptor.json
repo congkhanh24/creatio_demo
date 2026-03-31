@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab256375-af1b-466d-983b-41429199d11d",
+    "Name": "UsrYacthMobileRelatedPage",
+    "ModifiedOnUtc": "\/Date(1774888033000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Yacth (Mobile page settings)",
+    "DependsOn": []
+  }
+}
